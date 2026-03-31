@@ -1,0 +1,145 @@
+{
+  "info": {
+    "_postman_id": "1de2ae3e-6005-45e1-aa59-5f2cd6b3fcf3",
+    "name": "School-Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "24983726"
+  },
+  "item": [
+    {
+      "name": "healthCheck",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/healthCheck",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "healthCheck"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add School",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Ryan International High school\",\n    \"address\": \"kddjfkjrefjrjfkrjnfkjnhrkjrn\",\n    \"lat\": -30,\n    \"long\": -110\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/addSchool",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "addSchool"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "list Schools",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/listSchools?lat=40&long=160",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "lat",
+              "value": "40"
+            },
+            {
+              "key": "long",
+              "value": "160"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Deployed Add Schools",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"St. Pauls High School\",\n    \"address\": \"kddjfkjrefjrjfkrjnfkjnhrkjrn\",\n    \"lat\": -70,\n    \"long\": -150\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://school-management-wi8i.onrender.com/addSchool",
+          "protocol": "https",
+          "host": [
+            "school-management-wi8i",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "addSchool"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Deployed Get Schools",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://school-management-wi8i.onrender.com/listSchools?lat=40&long=160",
+          "protocol": "https",
+          "host": [
+            "school-management-wi8i",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "lat",
+              "value": "40"
+            },
+            {
+              "key": "long",
+              "value": "160"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
